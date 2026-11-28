@@ -45,10 +45,10 @@ Estudante de Análise e Desenvolvimento de Sistemas – UniCEUB.
 ## 📸 Capturas de tela
 
 ### Tela principal
-![Tela principal](tela-principal.png)
+![Tela principal](screenshots/tela-principal.png)
 
 ### Informações dos atores
-![Tela dos atores](tela-atores.png)
+![Tela dos atores](screenshots/tela-atores.png)
 
 ### Formulário
-![Formulário](tela-formulario.png)
+![Formulário](screenshots/tela-formulario.png)
