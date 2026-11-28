@@ -40,3 +40,15 @@ Desenvolvido por Pedro Henrique Sprenger do Nascimento
 Estudante de Análise e Desenvolvimento de Sistemas – UniCEUB.
 
 "GitHub" (https://github.com/pedrosprenger)
+
+
+## 📸 Capturas de tela
+
+### Tela principal
+![Tela principal](tela-principal.png)
+
+### Informações dos atores
+![Tela dos atores](tela-atores.png)
+
+### Formulário
+![Formulário](tela-formulario.png)
